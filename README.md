@@ -1,4 +1,6 @@
 # t3-watch
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sami-abdul-t3-watch-7b0c22a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sami-abdul-t3-watch-7b0c22a1)
+
 
 An agent on call for the things nobody watches. Checks run free; your agent wakes only when
 something changes.
